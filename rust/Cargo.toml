@@ -1,0 +1,10 @@
+[package]
+name = "negaposi"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+eframe = "0.38.0"
+image = "0.25.10"
+rfd = "0.18.0"
