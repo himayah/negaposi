@@ -145,7 +145,7 @@ class ThumbnailApp:
             return cached
         shown = self.batch.images[path].copy()
         shown.thumbnail((THUMB_SIZE, THUMB_SIZE))
-        photo = ImageTk.PhotoImage(shown)
+        photo = ImageTk.PhotoImage(shown, master=self.root)
         self.thumb_cache[path] = photo
         return photo
 

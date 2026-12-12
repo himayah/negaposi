@@ -67,7 +67,7 @@ class FullscreenViewer(tk.Toplevel):
         height = self.image_label.winfo_height() or self.winfo_screenheight()
         shown = self.session.current.copy()
         shown.thumbnail((max(width, 1), max(height, 1)))
-        self._photo = ImageTk.PhotoImage(shown)
+        self._photo = ImageTk.PhotoImage(shown, master=self)
         self.image_label.configure(image=self._photo)
 
     def _save(self) -> None:
